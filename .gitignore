@@ -9,3 +9,7 @@ Thumbs.db
 *.key
 
 .codex/config.toml
+.venv*/
+__pycache__/
+.obsidian/*
+!.obsidian/graph.json

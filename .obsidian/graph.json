@@ -1,0 +1,50 @@
+{
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "colorGroups": [
+    {
+      "query": "path:\"wiki/Карты\"",
+      "color": {
+        "a": 1,
+        "rgb": 12494076
+      }
+    },
+    {
+      "query": "path:\"wiki/Источники\"",
+      "color": {
+        "a": 1,
+        "rgb": 15712376
+      }
+    },
+    {
+      "query": "path:\"wiki/Практика\"",
+      "color": {
+        "a": 1,
+        "rgb": 8838577
+      }
+    },
+    {
+      "query": "path:\"wiki/Концепции\"",
+      "color": {
+        "a": 1,
+        "rgb": 8439500
+      }
+    },
+    {
+      "query": "path:\"human/\"",
+      "color": {
+        "a": 1,
+        "rgb": 7914993
+      }
+    },
+    {
+      "query": "path:\"AI/\"",
+      "color": {
+        "a": 1,
+        "rgb": 14522805
+      }
+    }
+  ]
+}
