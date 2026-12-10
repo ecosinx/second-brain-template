@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-control-mcp",
+  "name": "Obsidian Control MCP",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.7",
+  "description": "Manage notes, workspace, settings, plugins and themes through a local MCP server.",
+  "author": "Local development",
+  "isDesktopOnly": true
+}

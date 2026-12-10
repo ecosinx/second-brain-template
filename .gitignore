@@ -7,3 +7,5 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+
+.codex/config.toml
