@@ -1,0 +1,9 @@
+.obsidian/workspace*.json
+.obsidian/plugins/
+.trash/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
